@@ -212,7 +212,6 @@ sj_update <- function(which = c("all", "core", "deps")) {
 
 #' Install the strengejacke suite from github
 #'
-#' @importFrom devtools install_github
 #' @export
 install_sj_latest <- function() {
   if (requireNamespace("devtools", quietly = TRUE)) {
@@ -226,7 +225,7 @@ install_sj_latest <- function() {
       ), upgrade = "never"
     )
   } else {
-    message("Package \"devools\" required.")
+    message("Package \"devtools\" required.")
   }
 
 }
